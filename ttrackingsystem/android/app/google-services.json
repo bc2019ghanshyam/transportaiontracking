@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404461347004",
+    "project_id": "transit-tracker-7cdd5",
+    "storage_bucket": "transit-tracker-7cdd5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404461347004:android:b875aa1c4f11e292ba30b9",
+        "android_client_info": {
+          "package_name": "com.example.ttrackingsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjS0SZVNAJ23FG51vy6r77Z2Mr3nOmcjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

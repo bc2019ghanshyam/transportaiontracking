@@ -1,0 +1,54 @@
+# =========================
+# Django / Python
+# =========================
+
+djangobackend/__pycache__/
+djangobackend/**/__pycache__/
+djangobackend/.venv/
+djangobackend/venv/
+djangobackend/env/
+
+# Environment variables
+djangobackend/.env
+djangobackend/.env.*
+
+# Firebase / service account credentials
+djangobackend/serviceAccountKey.json
+
+# Python compiled files
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Flutter
+# =========================
+
+ttrackingsystem/.dart_tool/
+ttrackingsystem/build/
+
+# Flutter generated files
+ttrackingsystem/.flutter-plugins
+ttrackingsystem/.flutter-plugins-dependencies
+ttrackingsystem/.packages
+
+# Android
+ttrackingsystem/android/.gradle/
+ttrackingsystem/android/local.properties
+
+# iOS
+ttrackingsystem/ios/Pods/
+
+# =========================
+# IDE
+# =========================
+
+.idea/
+.vscode/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
